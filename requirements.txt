@@ -1,0 +1,7 @@
+# On top of the official jumper environment (MuJoCo, mjlab, torch, onnxruntime...).
+ultralytics>=8.4      # YOLO26 (AGPL-3.0, see README)
+opencv-python         # the camera window
+pillow                # the Chinese OSD and the dToF panel
+numpy
+scipy                 # video/make_bgm.py
+pytest                # tests

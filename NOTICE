@@ -1,0 +1,18 @@
+jumper-crab-pet
+Copyright 2026 jumper-crab-pet contributors
+
+Built on 跳跳 Jumper by 北京金钢科技有限公司 (KingKong Technology),
+https://github.com/KingKongRobotics/jumper (Apache License 2.0). This repository
+does not copy that code; it runs against a separate checkout of it, using its
+controller, policies and example bundle.
+
+Runtime dependencies installed separately, under their own licences:
+  - Ultralytics YOLO (AGPL-3.0)  https://github.com/ultralytics/ultralytics
+  - MuJoCo (Apache-2.0), OpenCV (Apache-2.0), Pillow (MIT-CMU), NumPy / SciPy (BSD)
+
+Images in assets/ (astronaut.png, camera.png, chelsea.png, coffee.png) are the
+scikit-image sample images of the same names, distributed under their own
+terms (public domain / CC0); see https://scikit-image.org/docs/stable/api/skimage.data.html
+
+DeepSeek is a trademark of its owner; this project calls its public API and is
+not affiliated with DeepSeek or with KingKong Technology.

@@ -1,0 +1,24 @@
+# API keys: never commit, never share.
+deepseek.key
+mimo.key
+*.key
+
+__pycache__/
+*.pyc
+*.log
+MUJOCO_LOG.TXT
+
+# Generated video material (large): rendered clips, segments, the cut, music, voice.
+video/clips/
+video/segments/
+video/raw/
+video/voice/
+video/*.mp4
+video/*.wav
+video/剪辑表.txt
+video/旁白字幕.srt
+video/cover/封面_原图.png
+video/cover/pick_*.png
+
+# Model weights (Ultralytics downloads them).
+*.pt
